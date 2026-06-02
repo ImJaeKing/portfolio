@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>임재성 | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Pretendard',sans-serif;
+}
+
+body{
+background:#f6f3ee;
+color:#111;
+overflow-x:hidden;
+}
+
+section{
+padding:120px 10%;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+width:450px;
+height:450px;
+background:#ded8cf;
+border-radius:53% 47% 39% 61%;
+right:-100px;
+top:120px;
+z-index:-1;
+}
+
+.hero h1{
+font-size:7rem;
+font-weight:800;
+line-height:0.9;
+}
+
+.hero p{
+font-size:1.3rem;
+margin-top:30px;
+max-width:600px;
+line-height:1.8;
+}
+
+.tag{
+display:inline-block;
+padding:8px 18px;
+background:black;
+color:white;
+border-radius:999px;
+margin-bottom:25px;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:80px;
+}
+
+.title{
+font-size:3rem;
+margin-bottom:40px;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 20px 50px rgba(0,0,0,0.08);
+margin-bottom:20px;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:30px;
+}
+
+.project{
+background:white;
+padding:40px;
+border-radius:25px;
+transition:.3s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+}
+
+.project h3{
+margin-bottom:20px;
+font-size:1.5rem;
+}
+
+.year{
+font-size:.9rem;
+color:#777;
+margin-bottom:10px;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.skill{
+padding:15px 25px;
+background:white;
+border-radius:999px;
+font-weight:600;
+}
+
+.timeline{
+border-left:3px solid black;
+padding-left:30px;
+}
+
+.timeline-item{
+margin-bottom:40px;
+}
+
+footer{
+padding:80px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div>
+
+<div class="tag">
+GAME DEVELOPER
+</div>
+
+<h1>
+임재성
+</h1>
+
+<p>
+기술을 통해 현실 문제를 해결하고,
+게임을 통해 새로운 경험을 만드는
+컴퓨터공학도입니다.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">소개</h2>
+
+<div class="about">
+
+<div>
+
+<div class="card">
+
+<h3>About Me</h3>
+
+<p>
+경동대학교 컴퓨터공학과 2학년에 재학 중이며
+AI, 게임 개발, 문제 해결형 소프트웨어 개발에
+관심을 가지고 있습니다.
+
+다양한 해커톤과 공모전에 참여하며
+아이디어를 실제 서비스 형태로 구현하는 경험을
+쌓고 있습니다.
+</p>
+
+</div>
+
+</div>
+
+<div>
+
+<div class="card">
+
+<h3>강점</h3>
+
+<ul>
+<li>도전정신과 실행력</li>
+<li>Python 활용 능력</li>
+<li>C 언어 기반 개발</li>
+<li>SQL 데이터 관리</li>
+<li>Unity 게임 개발</li>
+<li>AI 모델 활용 경험</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">프로젝트</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<div class="year">2026</div>
+
+<h3>항공기 회수자</h3>
+
+<p>
+Unity 기반 팀 프로젝트.
+비행기 회수 및 운항을 주제로 한 게임 개발.
+</p>
+
+</div>
+
+<div class="project">
+
+<div class="year">2025</div>
+
+<h3>스마트 정보관리 앱</h3>
+
+<p>
+국방기술 창업경진대회 본선 진출.
+GTD + PARA 기반 정보관리 시스템.
+</p>
+
+</div>
+
+<div class="project">
+
+<div class="year">2023</div>
+
+<h3>고독사 식별 서비스</h3>
+
+<p>
+YOLO와 Raspberry Pi를 활용하여
+고독사 및 침입범죄를 탐지하는 시스템.
+</p>
+
+</div>
+
+<div class="project">
+
+<div class="year">2023</div>
+
+<h3>스마트 보안 시스템</h3>
+
+<p>
+TensorFlow, Arduino,
+Raspberry Pi 기반 보안 플랫폼.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">수상 및 활동</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+2025 국방기술 활용 창업경진대회 본선 진출
+</div>
+
+<div class="timeline-item">
+2023 NET 챌린지 캠프 시즌10 본선 진출
+</div>
+
+<div class="timeline-item">
+2023 양주시 청년 정책 해커톤 장려상
+</div>
+
+<div class="timeline-item">
+2023 창업 아이디어 해커톤 최우수상
+</div>
+
+<div class="timeline-item">
+2023 AI 예측 프로그램 우수상
+</div>
+
+<div class="timeline-item">
+2023 진로로드맵 포트폴리오 우수상
+</div>
+
+<div class="timeline-item">
+2023 진로탐색학점제 최우수상
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">기술 스택</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">C</div>
+<div class="skill">SQL</div>
+<div class="skill">Unity</div>
+<div class="skill">YOLO</div>
+<div class="skill">TensorFlow</div>
+<div class="skill">Arduino</div>
+<div class="skill">Raspberry Pi</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>
+"실패를 두려워하지 않고,
+문제를 해결하는 개발자"
+</h2>
+
+</footer>
+
+</body>
+</html>
